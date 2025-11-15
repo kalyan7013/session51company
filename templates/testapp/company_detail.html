@@ -1,0 +1,15 @@
+{% extends 'testapp/base.html' %}
+{% block body_block %}
+<div class="container mt-4">
+    <h1 class="text-center mb-4">{{ company.name }} Information</h1>
+    <ol class="list-group">
+        <li class="list-group-item"><strong>Company Name:</strong> {{ company.name }}</li>
+        <li class="list-group-item"><strong>Location:</strong> {{ company.location }}</li>
+        <li class="list-group-item"><strong>CEO:</strong> {{ company.ceo }}</li>
+    </ol>
+</div>
+<a href="/update/{{company.id}}" class="btn btn-warning">Update Record </a>
+<a href="/delete/{{company.id}}" class="btn btn-danger">delete Record </a>
+
+<a href="/" class="btn btn-success">company List </a>
+{% endblock %}
